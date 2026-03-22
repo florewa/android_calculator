@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <!-- Область графика занимает весь экран -->
+    <com.example.calculator.GraphView
+        android:id="@+id/graphView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Графическая кнопка «Выход» поверх графика, в правом нижнем углу -->
+    <Button
+        android:id="@+id/btnExitGraph"
+        android:layout_width="120dp"
+        android:layout_height="48dp"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:text="Выход"
+        android:textSize="16sp"
+        android:backgroundTint="#D32F2F"
+        android:elevation="4dp" />
+
+</FrameLayout>

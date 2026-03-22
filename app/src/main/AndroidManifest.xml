@@ -25,6 +25,11 @@
         <activity
             android:name=".MainActivity"
             android:exported="false" />
+
+        <!-- График функции — вызывается из главного меню -->
+        <activity
+            android:name=".GraphActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

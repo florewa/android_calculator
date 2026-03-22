@@ -32,7 +32,7 @@
         android:layout_height="56dp"
         android:text="Графики"
         android:textSize="18sp"
-        android:backgroundTint="#78909C"
+        android:backgroundTint="#388E3C"
         android:layout_marginBottom="16dp" />
 
     <Button

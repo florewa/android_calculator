@@ -20,9 +20,13 @@ public class MenuActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
-        // Кнопка "Графики" — зарезервирована для ЛР3, не активна
+        // Кнопка "Графики" — открывает активность с графиком функции
         Button btnGraphics = findViewById(R.id.btnGraphics);
-        btnGraphics.setEnabled(false);
+        btnGraphics.setEnabled(true);
+        btnGraphics.setOnClickListener(v -> {
+            Intent intent = new Intent(MenuActivity.this, GraphActivity.class);
+            startActivity(intent);
+        });
 
         // Кнопка "Выход" — завершает приложение
         Button btnExit = findViewById(R.id.btnExit);
