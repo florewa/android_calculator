@@ -83,6 +83,10 @@ public class MainActivity extends AppCompatActivity {
         Button btnSqrt = findViewById(R.id.btnSqrt);
         if (btnSqrt != null) btnSqrt.setOnClickListener(v -> applyToA("sqrt"));
 
+        // Кнопка "Выход" — закрывает калькулятор и возвращает в главное меню
+        Button btnExitCalc = findViewById(R.id.btnExitCalc);
+        if (btnExitCalc != null) btnExitCalc.setOnClickListener(v -> finish());
+
         updateDisplay();
     }
 
